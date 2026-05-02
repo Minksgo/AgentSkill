@@ -1,0 +1,80 @@
+# ==========================
+# Environment & Secrets
+# ==========================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.yaml
+secrets.yml
+credentials.json
+*.secret
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ==========================
+# IDE / Editor
+# ==========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================
+# Node.js
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# ==========================
+# Logs & Cache
+# ==========================
+logs/
+*.log
+cache/
+tmp/
+.tmp/
+
+# ==========================
+# Data & Models
+# ==========================
+data/
+datasets/
+models/
+*.h5
+*.pt
+*.onnx
+*.bin
+
+# ==========================
+# Database
+# ==========================
+*.db
+*.sqlite
+*.sqlite3
